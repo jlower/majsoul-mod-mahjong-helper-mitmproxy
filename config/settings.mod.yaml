@@ -2,7 +2,7 @@
 config:
   character: 200044  # 当前看板娘
   characters:     # 各角色使用的皮肤
-    200001: 400106
+    200001: 400108
     200002: 400208
     200003: 400305
     200004: 400407
@@ -20,7 +20,7 @@ config:
     200016: 401608
     200017: 401709
     200018: 401804
-    200019: 401907
+    200019: 401908
     200020: 402006
     200021: 402107
     200022: 402202
@@ -67,7 +67,7 @@ config:
     200063: 406303
     200064: 406403
     200065: 406503
-    200066: 406605
+    200066: 406606
     200067: 406704
     200068: 406805
     200069: 406903
@@ -119,7 +119,7 @@ config:
     20000117: 40011703
     20000118: 40011801
     20000119: 40011903
-    20000120: 40012002
+    20000120: 40012003
     20000122: 40012202
     20000123: 40012303
     20000124: 40012403
@@ -131,6 +131,8 @@ config:
     20000129: 40012903
     20000130: 40013001
     20000131: 40013103
+    20000132: 40013201
+    20000133: 40013301
   nickname: 湊泔水 # 自定义你的名字
   star_chars:    # 星标角色
   - 200044
@@ -217,6 +219,7 @@ config:
   - 20000128
   - 20000131
   - 20000129
+  - 20000132
   bianjietishi: false # 强制启用便捷提示，用于部分场没有宝牌指示、和牌指示等
   title: 600003 # 当前使用的称号
   loading_image:    # 加载CG
@@ -470,6 +473,7 @@ config:
       - 30520013
       - 30520015
       - 308058
+      - 30520016
       item_id: 0
     - slot: 2
       type: 1
@@ -535,6 +539,7 @@ config:
       - 30530013
       - 30530015
       - 308059
+      - 30530016
       item_id: 0
     - slot: 3
       type: 1
@@ -647,6 +652,8 @@ config:
       - 30580032
       - 30580031
       - 308061
+      - 30580034
+      - 30580033
       item_id: 0
     - slot: 7
       type: 1
@@ -800,6 +807,7 @@ config:
       - 30560012
       - 30560013
       - 308060
+      - 30560014
       slot: 0
       item_id: 0
     2:
@@ -1051,19 +1059,21 @@ config:
     - character_id: 200080
       skin_id: 408001
     - character_id: 200001
-      skin_id: 400106
+      skin_id: 400101
     - character_id: 200001
       skin_id: 400102
     - character_id: 200001
-      skin_id: 400104
-    - character_id: 200001
       skin_id: 400103
     - character_id: 200001
-      skin_id: 400101
+      skin_id: 400104
     - character_id: 200001
       skin_id: 400105
     - character_id: 200001
+      skin_id: 400106
+    - character_id: 200001
       skin_id: 400107
+    - character_id: 200001
+      skin_id: 400108
     - character_id: 200017
       skin_id: 401701
     - character_id: 200017
@@ -1091,15 +1101,17 @@ config:
     - character_id: 200081
       skin_id: 408101
     - character_id: 200018
-      skin_id: 401804
-    - character_id: 200018
-      skin_id: 401803
+      skin_id: 401801
     - character_id: 200018
       skin_id: 401802
     - character_id: 200018
-      skin_id: 401801
+      skin_id: 401803
+    - character_id: 200018
+      skin_id: 401804
     - character_id: 200018
       skin_id: 401805
+    - character_id: 200018
+      skin_id: 401806
     - character_id: 200034
       skin_id: 403404
     - character_id: 200034
@@ -1117,8 +1129,6 @@ config:
     - character_id: 200050
       skin_id: 405004
     - character_id: 200066
-      skin_id: 406605
-    - character_id: 200066
       skin_id: 406601
     - character_id: 200066
       skin_id: 406602
@@ -1126,6 +1136,10 @@ config:
       skin_id: 406603
     - character_id: 200066
       skin_id: 406604
+    - character_id: 200066
+      skin_id: 406605
+    - character_id: 200066
+      skin_id: 406606
     - character_id: 200098
       skin_id: 409801
     - character_id: 200098
@@ -1133,31 +1147,35 @@ config:
     - character_id: 200098
       skin_id: 409803
     - character_id: 200003
-      skin_id: 400304
-    - character_id: 200003
-      skin_id: 400303
+      skin_id: 400301
     - character_id: 200003
       skin_id: 400302
     - character_id: 200003
-      skin_id: 400301
+      skin_id: 400303
+    - character_id: 200003
+      skin_id: 400304
     - character_id: 200003
       skin_id: 400305
     - character_id: 200003
       skin_id: 400306
+    - character_id: 200003
+      skin_id: 400307
     - character_id: 200019
       skin_id: 401901
-    - character_id: 200019
-      skin_id: 401905
     - character_id: 200019
       skin_id: 401902
     - character_id: 200019
       skin_id: 401903
     - character_id: 200019
-      skin_id: 401906
-    - character_id: 200019
       skin_id: 401904
     - character_id: 200019
+      skin_id: 401905
+    - character_id: 200019
+      skin_id: 401906
+    - character_id: 200019
       skin_id: 401907
+    - character_id: 200019
+      skin_id: 401908
     - character_id: 200035
       skin_id: 403503
     - character_id: 200035
@@ -1291,17 +1309,19 @@ config:
     - character_id: 200069
       skin_id: 406904
     - character_id: 200038
-      skin_id: 403806
-    - character_id: 200038
-      skin_id: 403805
-    - character_id: 200038
       skin_id: 403801
     - character_id: 200038
       skin_id: 403802
     - character_id: 200038
+      skin_id: 403803
+    - character_id: 200038
       skin_id: 403804
     - character_id: 200038
-      skin_id: 403803
+      skin_id: 403805
+    - character_id: 200038
+      skin_id: 403806
+    - character_id: 200038
+      skin_id: 403807
     - character_id: 200086
       skin_id: 408603
     - character_id: 200086
@@ -1339,10 +1359,6 @@ config:
     - character_id: 200087
       skin_id: 408703
     - character_id: 200008
-      skin_id: 400806
-    - character_id: 200008
-      skin_id: 400805
-    - character_id: 200008
       skin_id: 400801
     - character_id: 200008
       skin_id: 400802
@@ -1351,7 +1367,13 @@ config:
     - character_id: 200008
       skin_id: 400804
     - character_id: 200008
+      skin_id: 400805
+    - character_id: 200008
+      skin_id: 400806
+    - character_id: 200008
       skin_id: 400807
+    - character_id: 200008
+      skin_id: 400808
     - character_id: 200024
       skin_id: 402406
     - character_id: 200024
@@ -1524,10 +1546,14 @@ config:
       skin_id: 40012001
     - character_id: 20000120
       skin_id: 40012002
+    - character_id: 20000120
+      skin_id: 40012003
     - character_id: 20000106
       skin_id: 40010601
     - character_id: 20000106
       skin_id: 40010602
+    - character_id: 20000106
+      skin_id: 40010603
     - character_id: 20000107
       skin_id: 40010701
     - character_id: 20000107
@@ -1537,17 +1563,19 @@ config:
     - character_id: 20000107
       skin_id: 40010704
     - character_id: 200028
-      skin_id: 402805
-    - character_id: 200028
       skin_id: 402801
     - character_id: 200028
       skin_id: 402802
     - character_id: 200028
-      skin_id: 402804
-    - character_id: 200028
       skin_id: 402803
     - character_id: 200028
+      skin_id: 402804
+    - character_id: 200028
+      skin_id: 402805
+    - character_id: 200028
       skin_id: 402806
+    - character_id: 200028
+      skin_id: 402807
     - character_id: 200044
       skin_id: 404401
     - character_id: 200044
@@ -1596,22 +1624,26 @@ config:
       skin_id: 409303
     - character_id: 200093
       skin_id: 409304
-    - character_id: 20000131
-      skin_id: 40013101
-    - character_id: 20000131
-      skin_id: 40013102
-    - character_id: 20000131
-      skin_id: 40013103
+    - character_id: 20000132
+      skin_id: 40013201
+    - character_id: 20000132
+      skin_id: 40013202
+    - character_id: 20000121
+      skin_id: 40012101
+    - character_id: 20000121
+      skin_id: 40012102
+    - character_id: 20000121
+      skin_id: 40012103
     - character_id: 20000126
       skin_id: 40012601
     - character_id: 20000126
       skin_id: 40012602
-    - character_id: 20000102
-      skin_id: 40010203
-    - character_id: 20000102
-      skin_id: 40010202
-    - character_id: 20000102
-      skin_id: 40010201
+    - character_id: 20000124
+      skin_id: 40012401
+    - character_id: 20000124
+      skin_id: 40012402
+    - character_id: 20000124
+      skin_id: 40012403
     - character_id: 200046
       skin_id: 404602
     - character_id: 200046
@@ -1620,18 +1652,18 @@ config:
       skin_id: 404604
     - character_id: 200046
       skin_id: 404603
-    - character_id: 20000125
-      skin_id: 40012502
-    - character_id: 20000125
-      skin_id: 40012501
-    - character_id: 20000125
-      skin_id: 40012503
-    - character_id: 20000108
-      skin_id: 40010801
-    - character_id: 20000108
-      skin_id: 40010802
-    - character_id: 20000108
-      skin_id: 40010803
+    - character_id: 20000123
+      skin_id: 40012303
+    - character_id: 20000123
+      skin_id: 40012302
+    - character_id: 20000123
+      skin_id: 40012301
+    - character_id: 20000119
+      skin_id: 40011901
+    - character_id: 20000119
+      skin_id: 40011902
+    - character_id: 20000119
+      skin_id: 40011903
     - character_id: 200094
       skin_id: 409402
     - character_id: 200094
@@ -1656,34 +1688,34 @@ config:
       skin_id: 401502
     - character_id: 200015
       skin_id: 401501
-    - character_id: 20000119
-      skin_id: 40011901
-    - character_id: 20000119
-      skin_id: 40011902
-    - character_id: 20000119
-      skin_id: 40011903
-    - character_id: 20000123
-      skin_id: 40012303
-    - character_id: 20000123
-      skin_id: 40012302
-    - character_id: 20000123
-      skin_id: 40012301
-    - character_id: 20000124
-      skin_id: 40012401
-    - character_id: 20000124
-      skin_id: 40012402
-    - character_id: 20000124
-      skin_id: 40012403
+    - character_id: 20000108
+      skin_id: 40010801
+    - character_id: 20000108
+      skin_id: 40010802
+    - character_id: 20000108
+      skin_id: 40010803
+    - character_id: 20000125
+      skin_id: 40012502
+    - character_id: 20000125
+      skin_id: 40012501
+    - character_id: 20000125
+      skin_id: 40012503
+    - character_id: 20000102
+      skin_id: 40010203
+    - character_id: 20000102
+      skin_id: 40010202
+    - character_id: 20000102
+      skin_id: 40010201
     - character_id: 200079
       skin_id: 407901
     - character_id: 200079
       skin_id: 407903
     - character_id: 200079
       skin_id: 407902
-    - character_id: 20000121
-      skin_id: 40012101
-    - character_id: 20000121
-      skin_id: 40012102
-    - character_id: 20000121
-      skin_id: 40012103
+    - character_id: 20000131
+      skin_id: 40013101
+    - character_id: 20000131
+      skin_id: 40013102
+    - character_id: 20000131
+      skin_id: 40013103
   safe_mode: false  # 地铁模式，将除自己外所有人变成一姬初始形象，防止被误认为玩黄油。电脑形象请打开“游戏设置-偏好-电脑形象-一姬的初始形象”选项。
